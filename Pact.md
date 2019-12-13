@@ -4,12 +4,30 @@
 
 # Terminology
 
-| concept            | description                         | in-memory |
-|:-------------------|:------------------------------------|:----------|
-| Config             | 外部传入至内部的运行数据               | 否         |
-| ConfigGroup        | 某方面一致的config集合                | 否         |
-| Parameter          | 由配置和当前环境组成数据               | 是         |
-| ParameterVariables | Parameter集合                        | 是         |
+Define the scope of the word(property, option, ect).
+
+## Config
+
+- `description`：外部传入至内部的运行数据
+- `in-memory`：false
+
+## ConfigSet
+
+- `description`：某方面一致的`Config`集合
+- `in-memory`：false
+
+## Parameter
+
+- `description`：程序真正运行的依据，由配置和当前环境组成数据。
+- `in-memory`：true
+- `immutable`：true
+
+## ParameterSet
+
+- `description`: 某方面一致的`Parameter`集合
+- `in-memory`：true
+- `immutable`：true
+
 
 
 
