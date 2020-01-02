@@ -19,6 +19,21 @@
 - `Parser`又使用`Scanner`的输出，进行语法分析，弄成结构化语法数据结构
 - `Parser`还会改变`Scanner`的`token`顺序，因为将需要保存一定的输出(这部分违背我的直觉)
 
+### 如何控制代码路径
+
+`ForkJoin`相关的东西与这方面相似
+
+#### ForkJoinPool
+
+- `ctl`一般出现在`ExecutorService`中，用于控制其的主要状态。对于`ForkJoinPool`的情况：
+    1. 33～48是表示此线程池保持激活的线程数
+    2. 49～64时表示并行等级
+
+#### ForkJoinPool
+
+1.存储`WorkQueue`的数组长度必须是2的指数的数值：**减一刚好全位都是一，方便进行位运算**
+
+
 ## Third-Part Log Library
 
 ### 需要一个日志上下文，实时输出状态信息
